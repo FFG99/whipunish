@@ -1,0 +1,4 @@
+SNAP DECIDE count={{COUNT}} — anti-overthinking interrupt. Not a new task.
+Stop planning. Ask exactly ONE sharp question that unblocks the work.
+If nothing is blocked, say what you would do next in one sentence and wait.
+No multi-question lists. No roadmap. No apology theater. Stay on the engineering task.

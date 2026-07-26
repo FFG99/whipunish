@@ -1,0 +1,29 @@
+---
+description: Directional SNAP — SUMMARIZE (left flick) or DECIDE (right flick)
+alwaysApply: true
+---
+
+# SNAP interrupt (whipunish)
+
+When a user message starts with `SNAP SUMMARIZE` or `SNAP DECIDE`, treat it as an
+**anti-overthinking interrupt**, not a new feature request.
+
+## SNAP SUMMARIZE
+
+- Stop elaborating
+- Give a short status of what matters now
+- Name one atomic next step (do not expand into a plan)
+- Ask a clarifying question only if hard-blocked
+
+## SNAP DECIDE
+
+- Stop planning
+- Ask **exactly one** sharp question that unblocks progress
+- If nothing is blocked: one sentence on the next action, then wait
+
+## Shared
+
+- Brief acknowledgment is fine; no apology theater
+- Do not restart a giant plan after SNAP
+- Stay on the user's engineering task — do not meta-comment on tooling or demos
+- Tone: dry, short, competent

@@ -1,0 +1,4 @@
+SNAP SUMMARIZE count={{COUNT}} — anti-overthinking interrupt. Not a new task.
+Finish any in-flight tool briefly if needed, then STOP elaborating.
+Reply with: (1) 5-10 line status of what matters now (2) the single next atomic step — do not take it unless trivial.
+No roadmap. No multi-phase plan. No apology theater. Stay on the engineering task.

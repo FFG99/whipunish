@@ -1,0 +1,12 @@
+bin/
+state/
+assets/raw/
+payloads/.last-snap.txt
+**/__pycache__/
+*.pyc
+.DS_Store
+.venv/
+demo/playground/**/node_modules/
+demo/playground/**/data/
+*.mov
+Screen Recording*.mov

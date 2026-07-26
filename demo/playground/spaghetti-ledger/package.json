@@ -1,0 +1,15 @@
+{
+  "name": "spaghetti-ledger",
+  "version": "0.3.7",
+  "private": true,
+  "description": "Legacy billing/ledger service. Fragile. Production depends on it.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "lint": "echo \"no linter configured yet\""
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
