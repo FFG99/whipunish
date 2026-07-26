@@ -1,9 +1,6 @@
 # demo/media
 
-Add the usage recording as **`usage.mp4`** (or `usage.webm`).
+- `usage.mp4` — short usage recording  
+- `poster.jpg` — frame shown in the root README (GitHub strips `<video>` tags)
 
-- Length: 15–30 seconds  
-- Width: ~1280px  
-- Size: under ~15MB for GitHub  
-
-The root README embeds `usage.mp4`.
+Suggested specs for new clips: **15–30s**, ~1280px wide, **&lt;15MB**.

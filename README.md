@@ -15,7 +15,9 @@ Includes a short visual crack (slash + whip icon) and sound. Requires Cursor Age
 
 Left flick → **SUMMARIZE**. Right flick → **DECIDE**.
 
-<video src="demo/media/usage.mp4" controls width="720" title="whipunish usage"></video>
+[![whipunish usage demo](demo/media/poster.jpg)](demo/media/usage.mp4)
+
+[▶ Watch demo (mp4)](demo/media/usage.mp4)
 
 ## Requirements
 
