@@ -1,6 +1,6 @@
 # demo/media
 
-- `usage.mp4` — short usage recording  
-- `poster.jpg` — frame shown in the root README (GitHub strips `<video>` tags)
+- `usage.gif` — embedded in the root README (GitHub plays GIFs inline)
+- `usage.mp4` — same clip, higher quality / download
 
-Suggested specs for new clips: **15–30s**, ~1280px wide, **&lt;15MB**.
+Suggested specs: **15–30s**, ~720px wide GIF, keep the GIF under a few MB.
